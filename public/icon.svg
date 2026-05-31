@@ -1,0 +1,13 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="180" height="180" rx="37" fill="#0f0f12"/>
+  <defs>
+    <linearGradient id="brandGradient" x1="40" y1="40" x2="140" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5b7cfa"/>
+      <stop offset="1" stop-color="#9b6dff"/>
+    </linearGradient>
+  </defs>
+  <path
+    d="M48 128V52H68L90 92L112 52H132V128H112V82L90 118L68 82V128H48Z"
+    fill="url(#brandGradient)"
+  />
+</svg>
